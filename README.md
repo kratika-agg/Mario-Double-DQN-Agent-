@@ -1,4 +1,4 @@
-# Mario Double DQN Agent
+# Mario Double DQN Agentt
 
 A Reinforcement Learning project that trains an AI agent to play **Super Mario Bros.** using **Double Deep Q-Network (Double DQN)**.
 
