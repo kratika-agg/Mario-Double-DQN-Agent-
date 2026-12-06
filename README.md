@@ -344,6 +344,7 @@ Through this project, I explored and implemented:
 - Model training and evaluation.
 - Training metric tracking and visualization.
 - Experiment comparison and performance analysis.
+- Epsilon-Greedy exploration.
 
 ---
 
