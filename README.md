@@ -332,7 +332,7 @@ Neither model successfully completed the level during the reported evaluations.
 
 ---
 
-## Learning Outcomes and Conclusions
+## Learning Outcomes
 
 Through this project, I explored and implemented:
 
