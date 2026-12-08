@@ -106,7 +106,7 @@ The final state representation has the shape:
 
 `(4, 84, 84)`
 
-The agent uses two available actions:
+The agent uses two available actions that are:
 
 - Move right.
 - Move right and jump.
