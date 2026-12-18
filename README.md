@@ -149,7 +149,7 @@ Mario-Double-DQN-Agent/
 
 ---
 
-## Installation and Setup
+## Installation and Setup guide
 
 ### 1. Clone the Repository
 
