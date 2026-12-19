@@ -6,7 +6,7 @@ The agent learns to interact with the game environment through trial and error, 
 
 ---
 
-## Project Overview and
+## Project Overview
 
 This project implements a Double DQN-based reinforcement learning agent that learns to play Super Mario Bros. using visual game observations.
 
