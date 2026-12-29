@@ -10,7 +10,7 @@ The agent learns to interact with the game environment through trial and error, 
 
 This project implements a Double DQN-based reinforcement learning agent that learns to play Super Mario Bros. using visual game observations.
 
-The agent receives processed game frames as input, predicts Q-values for available actions, and gradually improves its gameplay through experience replay and target network updates.
+The agent receives processed game frames as input, predicts Q-values for available actions, and gradually improves its gameplay through experience replay and target network updatess.
 
 Two training experiments were conducted:
 - **100 Episodes:** Produced the better-performing final model.
