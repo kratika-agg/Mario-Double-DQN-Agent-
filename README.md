@@ -28,7 +28,7 @@ After evaluation, the 100-episode model was selected as the final checkpoint bec
 - Frame skipping and frame stacking.
 - Grayscale conversion and image resizing.
 - Training metrics logging.
-- Reward and loss visualizationn.
+- Reward and loss visualization.
 - Greedy evaluation of trained models.
 - Fullscreen gameplay using the trained agent.
 
